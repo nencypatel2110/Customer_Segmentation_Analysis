@@ -1,0 +1,5 @@
+Segment,Customers,Avg_Recency,Avg_Frequency,Avg_Monetary,Total_Revenue,Customers_%,Revenue_%
+High-Value,713,12.2,13.8,8088.0,5766757.1,16.4,64.9
+Regular,837,17.7,2.2,557.3,466479.0,19.3,5.2
+At-Risk,1166,71.6,4.1,1801.8,2100873.0,26.9,23.6
+Inactive,1622,181.5,1.3,341.0,553099.8,37.4,6.2
